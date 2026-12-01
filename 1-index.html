@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutomIT: Telegram content transfer bot</title>
+<meta name="description" content="Move channel and group content between Telegram chats with your own private bot. Use worker accounts, never your personal one.">
+<link rel="icon" href="logo.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0d0d0f;color:#f2f2f4;line-height:1.55}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 40px;text-align:center}
+header img{width:84px;height:84px;border-radius:20px}
+h1{font-size:clamp(30px,5vw,48px);margin:18px 0 12px;line-height:1.15}
+.sub{font-size:19px;color:#b9b9c2;max-width:640px;margin:0 auto 28px}
+.btn{display:inline-block;background:#2aabee;color:#fff;font-weight:700;font-size:20px;padding:16px 40px;border-radius:14px;text-decoration:none}
+.btn:hover{background:#1f95d3}
+section{padding:40px 0}h2{font-size:28px;margin:0 0 20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:#17171b;border:1px solid #26262d;border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:#b9b9c2}
+.hl{background:linear-gradient(135deg,#12303f,#17171b);border:1px solid #2aabee66}
+.price{font-size:32px;font-weight:800}.price small{font-size:15px;font-weight:500;color:#b9b9c2}
+.card ul{padding-left:18px;margin:12px 0 0;color:#b9b9c2}
+.video{aspect-ratio:16/9;background:#17171b;border:1px dashed #3a3a44;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#777}
+.video iframe{width:100%;height:100%;border:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.shots img{width:100%;border-radius:14px;border:1px solid #26262d}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:#17171b;border-radius:14px;padding:16px 20px 16px 60px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:18px;top:14px;width:28px;height:28px;border-radius:50%;background:#2aabee;text-align:center;font-weight:700;line-height:28px}
+footer{text-align:center;color:#777;padding:40px 0 60px;font-size:14px}
+</style></head><body>
+<header><div class="w">
+<img src="logo.png" alt="AutomIT logo">
+<h1>Move Telegram content between chats.<br>Without risking your own account.</h1>
+<p class="sub">AutomIT is a Telegram bot that transfers messages, photos and videos from one chat to another. You get your own private bot, and it runs on worker accounts, not your personal one.</p>
+<a class="btn" href="https://t.me/AUTEITBOT">Open the bot</a>
+</div></header>
+
+<section><div class="w"><div class="card hl">
+<h3>Your personal account stays out of it</h3>
+<p>Never register your personal Telegram account. Register worker accounts instead, and if one gets limited you swap it for another. You can start with a single account and add more workers whenever you need.</p>
+</div></div></section>
+
+<section><div class="w"><h2>How it works</h2>
+<ol class="steps">
+<li>Open the bot and pick a plan.</li>
+<li>After payment, you get your own private bot instance. It is yours alone, not shared with other customers.</li>
+<li>Register your worker accounts in your bot.</li>
+<li>Set a source and a target, then start the transfer. Pause, resume or cancel from the panel at any time.</li>
+</ol></div></section>
+
+<section><div class="w"><h2>See it in action</h2>
+<div class="video" id="demo">
+<iframe src="https://www.youtube-nocookie.com/embed/R_Oqdnfyghg" title="AutomIT demo" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div></div></section>
+
+<section><div class="w"><h2>What you can do</h2>
+<div class="grid">
+<div class="card"><h3>Full transfers</h3><p>Text, photos and videos, oldest to newest or the reverse.</p></div>
+<div class="card"><h3>Live control panel</h3><p>Track progress, see what was transferred, skipped or failed, and pause or resume.</p></div>
+<div class="card"><h3>Your own private bot</h3><p>A separate instance for every paying customer.</p></div>
+<div class="card"><h3>Large jobs</h3><p>Thousands of items in a single task.</p></div>
+</div></div></section>
+
+<section><div class="w"><h2>The panel</h2>
+<div class="shots"><img src="shot1.jpg" alt="Transfer panel, paused task" loading="lazy"><img src="shot2.jpg" alt="Transfer completed" loading="lazy"><img src="shot3.jpg" alt="Transfer progress" loading="lazy"><img src="shot4.jpg" alt="Completed task with stats" loading="lazy"></div>
+</div></section>
+
+<section><div class="w"><h2>Plans</h2>
+<div class="grid">
+<div class="card"><h3>Basic</h3><div class="price">$40 <small>/ month</small></div><ul><li>Your own private bot</li><li>Up to 5 accounts, swappable anytime</li><li>10 operations at once</li><li>Unlimited data</li></ul></div>
+<div class="card"><h3>Advanced</h3><div class="price">$80 <small>/ month</small></div><ul><li>Your own private bot</li><li>Unlimited managed accounts</li><li>50 operations at once</li><li>Unlimited data</li></ul></div>
+<div class="card"><h3>Reseller</h3><div class="price">$1000 <small>/ year</small></div><ul><li>You can get your own bot factory, and resell AutomIT to your own customers.</li></ul></div>
+</div>
+<p style="text-align:center;margin-top:32px"><a class="btn" href="https://t.me/AUTEITBOT">Open the bot</a></p>
+</div></section>
+<footer>AutomIT &middot; Telegram: @AUTEITBOT</footer>
+</body></html>
