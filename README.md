@@ -2,7 +2,7 @@
 
 **English** | [العربية](README.ar.md)
 
-AutomIT is a platform for Telegram content management. It helps you manage content between the channels and groups you have access to, through your own bot that moves, clones and links content, with options that control how each operation runs. You get your own private bot, and it runs on worker accounts, so your personal account stays safe.
+AutomIT is a platform for Telegram content management. It manages content between the channels and groups you own or have access to: transferring, copying, mirroring and linking it, with options that control how each operation runs. You get your own private bot, and it runs on worker accounts, so your personal account stays safe.
 
 **Start here: [@AUTEITBOT](https://t.me/AUTEITBOT)** | Website: https://automit-app.github.io/
 
@@ -49,6 +49,8 @@ Custom development and customization are available on request.
 ## Contact
 
 Telegram: [@AUTEITBOT](https://t.me/AUTEITBOT)
+
+Message us to learn about subscription details and choose the plan that suits you.
 
 AutomIT — more flexible management for your Telegram content.
 
