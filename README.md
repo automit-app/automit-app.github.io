@@ -1,8 +1,8 @@
-# AutomIT: Telegram Group & Channel Mirroring Bot
+# AutomIT: Telegram Content Management, Transfer & Copying Bot
 
 **English** | [العربية](README.ar.md)
 
-AutomIT is a Telegram bot for **channel cloning, group mirroring and auto-forwarding**. It copies messages, photos and videos from one channel or group to another, and keeps them in sync automatically. No code needed. You get your own private bot, and it runs on worker accounts, so your personal account stays safe.
+AutomIT is a Telegram bot for **content management, transfer and copying** in the channels and groups you own or have access to. It moves messages, photos and videos between them, and keeps new content in sync automatically. No code needed. You get your own private bot, and it runs on worker accounts, so your personal account stays safe.
 
 **Start here: [@AUTEITBOT](https://t.me/AUTEITBOT)** | Website: https://automit-app.github.io/
 
